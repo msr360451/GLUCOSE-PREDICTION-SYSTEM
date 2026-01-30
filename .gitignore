@@ -10,7 +10,7 @@ node_modules/
 # Env
 .env
 
-# Archives
+
 *.zip
 
 # OS
